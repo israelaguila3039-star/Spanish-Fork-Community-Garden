@@ -1,0 +1,137 @@
+/*Normal stuff*/
+
+body, header, main, footer, h1, h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+header {
+    background-color:#dce3d5;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    padding: 15px 20px;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+body h1 {
+    text-align: center;
+    margin: 10px;
+    color: darkgreen;
+}
+
+h2 {
+    color: crimson;
+}
+
+main {
+    padding-top: 50px;
+}
+
+footer {
+    text-align: center;
+    background-color: darkgreen;
+    color: white;
+}
+
+footer ul {
+    list-style: none;
+    padding: 20px;
+}
+
+footer ul li a {
+    color:whitesmoke;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: forestgreen;
+
+}
+
+
+/*Table stuff*/
+table {
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 80%;
+}
+
+caption {
+    font-size: large;
+    color: forestgreen;
+    font-weight: bold;
+}
+
+th, td {
+    border: 2px solid #000000;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    vertical-align: top;
+    text-align: center;
+    height: 45px;
+}
+
+td div {
+    text-align: left;
+    margin: 0;
+    color: grey;
+    font-size: small;
+}
+
+
+
+/*Classes*/
+.container {
+    display: flex;
+}
+
+.left-side {
+    width: 50%;
+    text-align: center;
+    box-sizing: border-box;
+    margin-right: auto;
+}
+
+.right-side {
+    width: 50%;
+    text-align: center;
+    box-sizing: border-box;
+    margin-left: auto;
+}
+
+.left-side-img {
+    width: 45%;
+    margin-left: 2rem;
+    text-align: center;
+    box-sizing: border-box;
+    margin-right: auto;
+}
+
+.right-side-img {
+    width: 45%;
+    margin-right: 2rem;
+    text-align: center;
+    box-sizing: border-box;
+    margin-left: auto;
+}
