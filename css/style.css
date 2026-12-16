@@ -25,6 +25,10 @@ body h1 {
     color: darkgreen;
 }
 
+p {
+    text-align: center;
+}
+
 h2 {
     color: crimson;
 }
