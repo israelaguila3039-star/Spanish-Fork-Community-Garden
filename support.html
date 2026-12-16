@@ -4,7 +4,6 @@
         <title>SupportUs</title>
         <meta charset="utf-8">
         <link rel="stylesheet" href="css/style.css">
-        <link rel="script" href="js/script.js">
         <link rel="apple-touch-icon" sizes="180x180" href="media/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16x16.png">
@@ -25,6 +24,52 @@
         </header>
         <main>
             <h1>SUPPORT US</h1>
+            <br>
+            <br>
+            <p>
+                Donate to support our mission of growing this community and providing hand grown produce
+                to it.
+            </p>
+            <img src="images/charity.jpg" alt="hands unite" class="centered">
+            <button class="button" onclick="show()">DONATE</button>
+            <div id="hidden" style="display: none;">
+                <fieldset>
+                    <legend>Supporter Info</legend>
+
+                    <label>First Name:</label>
+                    <input type="text" name="fname" id="fname">
+
+                    <label>Last Name:</label>
+                    <input type="text" name="lName" id="lName">
+
+                    <label>Email Address:</label>
+                    <input type="email" name="email" id="email">
+
+                    <label>Phone Number:</label>
+                    <input type="tel" name="phone" id="phone">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Payment Information</legend>
+
+                    <label>Card Name:</label>
+                    <input type="text" name="cName" id="cName">
+
+                    <label>Card Number:</label>
+                    <input type="number" name="cNum" id="cNum">
+
+                    <label>Expiration Date:</label>
+                    <input type="text" name="expDate" id="expDate" placeholder="MM/YY">
+
+                    <label>CCV:</label>
+                    <input type="number" name="ccv" id="ccv">
+
+                    <label>Donation Amount:</label>
+                    <input type="number" name="amount" id="amount" step="0.1" placeholder="0.00">
+                </fieldset>
+
+                <button class="button" onclick="hide()">Submit</button>
+            </div>
         </main>
         <footer>
             <div class="container">
@@ -56,5 +101,7 @@
                 </div>
             </div>
         </footer>
+        <script src="jquery-4.1.0.min.js"></script>
+        <script  src="js/script.js"></script>
     </body>
 </html>

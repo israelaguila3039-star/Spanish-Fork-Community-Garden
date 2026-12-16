@@ -75,6 +75,16 @@ nav ul li a:hover {
     color: white;
 }
 
+/*Form stuff*/
+legend{
+    margin: auto auto;
+}
+
+label {
+    display: block;
+    margin: 5px auto;
+}
+
 
 /*Grid stuff*/
 article {
@@ -166,4 +176,9 @@ td div {
 .centered {
     display: block;
     margin: 20px auto;
+}
+
+.button {
+    display: block;
+    margin: 10px auto;
 }
